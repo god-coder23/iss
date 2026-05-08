@@ -105,7 +105,7 @@ function devApiPlugin(env) {
               "Content-Type": "application/json",
             },
             body: JSON.stringify({
-              model: "zai-org/GLM-5.1:together",
+              model: "mistralai/Mistral-7B-Instruct-v0.2:featherless-ai",
               messages: [
                 {
                   role: "system",

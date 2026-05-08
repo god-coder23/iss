@@ -33,7 +33,7 @@ Notes:
   Spaceflight News API for science
 - `HF_API_TOKEN` is used by the Vercel serverless chat endpoint so the token does not need to be exposed in the browser.
 - `VITE_AI_TOKEN` remains as a browser fallback for local development.
-- The chatbot now uses Hugging Face Router chat completions with `zai-org/GLM-5.1:together`.
+- The chatbot now uses Hugging Face Router chat completions with `mistralai/Mistral-7B-Instruct-v0.2:featherless-ai`.
 - If the AI token is missing, the chatbot still works through local grounded response logic using loaded dashboard data.
 
 ## Main features
